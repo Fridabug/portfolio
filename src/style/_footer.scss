@@ -1,0 +1,27 @@
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 3rem 0;
+    ul {
+        width: 50%;
+        margin: 1rem auto;
+        display: flex;
+        justify-content: space-around;
+        padding: 0;
+        a {
+            font-size: 1.5rem;
+        }
+
+        a:focus, a:active {
+        color: #81B29A;
+        }
+    }
+  
+    p  {
+       margin-top: 2rem;
+  
+       i {
+           opacity: 0.6;
+       }
+    }
+  }

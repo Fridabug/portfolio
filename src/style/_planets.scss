@@ -1,0 +1,83 @@
+// animation
+
+.animation {
+    position: relative;
+    width: 640px;
+    height: 460px;
+    flex-shrink: 1;
+  }
+
+//   @media (min-width: 990px) {
+//     .animation {
+//         display: none;
+//     }
+//   }
+
+//Hover
+
+.animation:hover > .rotation-small, .animation:hover > .rotation-medium, .animation:hover > .rotation-large {
+  animation-play-state: paused;
+}
+  
+// Planets
+  
+  .planet {
+      position: absolute;
+      border-radius: 50%;
+      border: 1px solid #FDF4ED;
+      background-color: #061723;
+  }
+  
+  .planet-large {
+      left: 128px;
+      top: 50px;
+      width: 320px;
+      height: 320px;
+      z-index: 1;
+  }
+  
+  .rotation-medium {
+      position: relative;
+      width: 320px;
+      height: 320px;
+      animation: rotation 26s linear infinite;
+  }
+  
+  .planet-medium {
+      top: 25px;
+      right: 0;
+      z-index: 2;
+      height: 80px;
+      width: 80px;
+      margin: 0 auto;
+  }
+  
+  .rotation-small {
+      position: absolute;
+      top: 0px;
+      right: 0px;
+      width: 320px;
+      height: 320px;
+      animation: rotation 14s linear infinite;
+  }
+  
+  .planet-small {
+      left: 65px;
+      top: 0;
+      width: 40px;
+      height: 40px;
+  }
+  
+  @keyframes rotation {
+      0% {
+          transform: rotate(0deg);
+      }
+  
+      50% {
+          transform: rotate(180deg);
+      }
+  
+      100% {
+          transform: rotate(360deg);
+      }
+  }
