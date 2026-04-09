@@ -4,9 +4,9 @@ import Planets from './Planets';
 function Home() {
   return (
     <div className='main'>
-      <section class="top">
+      <section className="top">
         {/* <!-- Intro --> */}
-        <div class="intro">
+        <div className="intro">
           <h1>Hey, I'm <span>Frida</span>.</h1>
           <h1>I'm a Full Stack Developer building digital solutions.</h1>
           <p>Let's work on a project together.</p>
@@ -14,10 +14,10 @@ function Home() {
         <Planets/>
       </section>  
     {/* about me */}
-      <section class="about-me" id="about-me">
-        <div class="about-me-img">
+      <section className="about-me" id="about-me">
+        <div className="about-me-img">
         </div>
-        <div class="about-me-txt">
+        <div className="about-me-txt">
           <h3>A BIT ABOUT ME</h3>
           <p>
             I am an experienced illustrator and skillful web developer. I work responsibly and I am team-oriented. Staying

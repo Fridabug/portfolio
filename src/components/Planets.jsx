@@ -6,17 +6,14 @@ function Planets() {
   let render;
 
   return (
-    <div>
-      {/* Planets */}
-      <div class="animation">
-        <div class="planet-large planet">
-            <div class="rotation-medium">
-            <div class="planet-medium planet"></div>
-            </div>
-            <div class="rotation-small">
-            <div class="planet-small planet"></div>
-            </div>
-        </div>
+    <div className="animation">
+      <div className="planet-large planet">
+          <div className="rotation-medium">
+          <div className="planet-medium planet"></div>
+          </div>
+          <div className="rotation-small">
+          <div className="planet-small planet"></div>
+          </div>
       </div>
     </div>
   )
