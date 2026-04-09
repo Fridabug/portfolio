@@ -26,7 +26,7 @@ const skills = ['React', 'Ruby on Rails', 'HTML & CSS'];
       <div className="skills main">  
         <h1>Skills</h1> 
         <p>I've got a wide spectrum of experience </p>
-        <section class="skills-icons">
+        <section className="skills-icons">
           <FaReact/> <SiRubyonrails/> <SiJavascript/> <DiRuby/> <DiSass/> <SiPostgresql/>
           <FaBootstrap/> <SiCss3/> <SiHtml5/> <CgFigma/> <SiHeroku/> <FaNode/>
         </section>

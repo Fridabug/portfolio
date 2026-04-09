@@ -10,7 +10,7 @@ function Footer() {
   return (
     <footer className="navbar-dark bg-dark" id="contact"> 
       <ul>
-        <li class="nav-item">
+        <li className="nav-item">
           <a href="mailto:friederikespring@posteo.de" target="_blank">
             <MdOutlineLocalPostOffice/>
           </a>
