@@ -9,6 +9,11 @@ const NavLinks = () => {
             </Link>
             </li>
             <li className='nav-item'>
+            <Link className='nav-link' to='/comic/1'>
+                comic
+            </Link>
+            </li>
+            <li className='nav-item'>
             <Link className='nav-link' to='/skills'>
                 skills
             </Link>
